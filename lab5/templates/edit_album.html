@@ -1,0 +1,8 @@
+{% extends 'base.html' %}
+{% block content %}
+<form method="post">
+<input name="title" placeholder="Title" value="{{album.title if album else ''}}"><br>
+<textarea name="description">{{album.description if album else ''}}</textarea><br>
+<button>Save</button>
+</form>
+{% endblock %}

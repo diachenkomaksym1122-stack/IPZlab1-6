@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Music Band</title>
+<style>
+body { font-family: Arial; background:#111; color:#fff; }
+nav a { margin:10px; color:#0ff; text-decoration:none; }
+.container { padding:20px; }
+.card { background:#222; padding:15px; margin:10px 0; border-radius:10px; }
+</style>
+</head>
+<body>
+<nav>
+<a href="/">Home</a>
+<a href="/about">About</a>
+<a href="/history">History</a>
+<a href="/albums">Albums</a>
+</nav>
+<div class="container">
+{% block content %}{% endblock %}
+</div>
+</body>
+</html>

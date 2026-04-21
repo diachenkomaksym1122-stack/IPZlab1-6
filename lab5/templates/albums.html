@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>Albums</h1>
+<a href="/add">Add Album</a>
+{% for a in albums %}
+<div class="card">
+<h3>{{a.title}}</h3>
+<p>{{a.description}}</p>
+<a href="/album/{{a.id}}">View</a>
+<a href="/edit/{{a.id}}">Edit</a>
+<a href="/delete/{{a.id}}">Delete</a>
+</div>
+{% endfor %}
+{% endblock %}
